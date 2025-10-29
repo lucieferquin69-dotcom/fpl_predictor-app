@@ -1,0 +1,5 @@
+id,name,team,position,price,points_last_gw,total_points,selected_by_percent
+0,Placeholder Player A,Team A,FWD,7.5,0,0,0.1
+1,Placeholder Player B,Team B,MID,8.0,0,0,0.2
+2,Placeholder Player C,Team C,DEF,5.0,0,0,0.3
+3,Placeholder Goalkeeper D,Team D,GKP,4.5,0,0,0.1
